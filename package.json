@@ -1,0 +1,17 @@
+{
+  "name": "wp-finder",
+  "version": "1.0.0",
+  "description": "Build pipeline for the WP Finder WordPress theme.",
+  "private": true,
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify",
+    "watch": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.16",
+    "tailwindcss": "^3.4.17"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,15 @@
+# Build toolchain. Reinstall with `npm install`.
+node_modules/
+
+# Compiled stylesheet. Rebuild with `npm run build`.
+#
+# Commented out by default: most people distributing a WordPress theme need
+# theme.css present in the package, because the theme cannot render without it
+# and end users will not run a build step. Uncomment this line if your
+# deployment pipeline builds the stylesheet for you.
+# assets/css/theme.css
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+*.swp

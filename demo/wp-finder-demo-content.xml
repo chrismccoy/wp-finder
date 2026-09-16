@@ -1,0 +1,2154 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>WP Finder Demo</title>
+	<link>https://demo.example.com</link>
+	<description>Demo content for the WP Finder theme</description>
+	<pubDate>Mon, 17 Aug 2026 09:41:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://demo.example.com</wp:base_site_url>
+	<wp:base_blog_url>https://demo.example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[fris]]></wp:author_login>
+		<wp:author_email><![CDATA[fris@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[fris]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[Fris]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[Hall]]></wp:author_last_name>
+	</wp:author>
+
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[design]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Design]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[engineering]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Engineering]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>4</wp:term_id>
+		<wp:category_nicename><![CDATA[writing]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Writing]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>5</wp:term_id>
+		<wp:category_nicename><![CDATA[productivity]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Productivity]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>6</wp:term_id>
+		<wp:category_nicename><![CDATA[changelog]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Changelog]]></wp:cat_name>
+	</wp:category>
+	<wp:tag>
+		<wp:term_id>20</wp:term_id>
+		<wp:tag_slug><![CDATA[essay]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Essay]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>21</wp:term_id>
+		<wp:tag_slug><![CDATA[tutorial]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Tutorial]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>22</wp:term_id>
+		<wp:tag_slug><![CDATA[tools]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Tools]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>23</wp:term_id>
+		<wp:tag_slug><![CDATA[note]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Note]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>24</wp:term_id>
+		<wp:tag_slug><![CDATA[update]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Update]]></wp:tag_name>
+	</wp:tag>
+	<wp:term>
+		<wp:term_id>40</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[favorites]]></wp:term_slug>
+		<wp:term_name><![CDATA[Favorites]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>41</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[dock]]></wp:term_slug>
+		<wp:term_name><![CDATA[Dock]]></wp:term_name>
+	</wp:term>
+
+	<item>
+		<title><![CDATA[Designing with intentions, not trends]]></title>
+		<link>https://demo.example.com/?p=101</link>
+		<pubDate>2026-08-17 09:41:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Good interfaces don&#8217;t chase. They intend. When you open a file browser you don&#8217;t see translucency because it is fashionable &#8212; you see it because materials communicate hierarchy, and hierarchy is what lets you find things without reading.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Intent versus trends</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Trends are shortcuts. Intentions are systems. I rebuilt this index six times to get the sidebar spacing right. Not because twelve pixels versus sixteen is visible on its own, but because it changes how quickly your eye can scan a column of categories.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>Design that pays rent is design that reduces cognitive load. Every single time.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:paragraph --><p>The test I keep coming back to: if I removed this, would anyone be slower? If the answer is no, the element is decoration wearing a job title.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Calm software</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Calm is not the same as minimal. Calm is predictable. The category list is always on the left. The preview is always on the right. The dock is always at the bottom. You stop looking for the interface and start looking at the work.</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Links rather than JavaScript filters, so every view has a URL</li><li>Preview as an enhancement, never a requirement</li><li>Keyboard navigation that matches what the metaphor promises</li><li>Scroll containers that behave like the thing they imitate</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Keep the shell consistent and let the content fill the space. That is the whole rule.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Hierarchy is a promise</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Every surface in an interface makes a claim about importance, and the user learns those claims within seconds. A panel that sits above another panel is saying &#8220;I am the thing you are working on.&#8221; If that stops being true on some other screen, you have not made a visual mistake &#8212; you have broken a promise, and the user now has to read the interface rather than glance at it.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>This is the argument for consistency that actually holds up. Consistency is not about looking tidy. It is about not lying to someone who has already learned your grammar.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Three surfaces is usually enough</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Recessed, level, and raised. A recessed surface holds input. A level surface holds content. A raised surface holds something temporary that will go away. Almost every interface I admire uses roughly this vocabulary, and almost every interface I find exhausting uses eight surfaces with no rule about which is which.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Density is a decision, not a default</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Dense interfaces are not worse. A trading terminal that wasted space would be a bad trading terminal. But density has to be chosen for a reason connected to what the person is doing, and most products inherit their density from whatever component library they installed.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The useful question is: how many of these will a person look at in one sitting? If the answer is three, give them room. If the answer is two hundred, every pixel of padding is a row they cannot see, and generosity becomes a cost you are passing to them.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>Whitespace is not a style. It is a claim about how many things you expect someone to hold in their head at once.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>Where taste actually lives</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>People talk about taste as though it were a preference for particular colours. In practice, the designers I learn most from are simply the ones who notice more. They see that the icon is a half-pixel off centre, that the transition overshoots, that two labels use different verb tenses. None of that is preference. It is attention, applied consistently, for long enough that it compounds.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Which is good news, because attention is trainable and preference is not. The way to get better is not to develop opinions about gradients. It is to look at your own work for longer than is comfortable, in the state a real user will see it, on the day you would rather ship it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The thing I keep relearning</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Every project, at some point, I add something clever. A transition that reveals structure. A layout that adapts in an interesting way. And every project, some months later, I take it out, because the cleverness was solving a problem I found interesting rather than a problem the user had.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The work that survives is nearly always the work that was slightly boring to build. That is not an argument against ambition. It is an argument for spending the ambition on the parts nobody will notice individually and everybody will feel collectively.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Why timeless interfaces beat trendy ones. A guide to calm software that hides complexity the way a good file browser does.]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-17 09:41:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-17 09:41:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-17 09:41:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-17 09:41:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[designing-with-intentions]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+		<wp:comment>
+			<wp:comment_id>1</wp:comment_id>
+			<wp:comment_author><![CDATA[Alex]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[alex@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-08-17 11:20:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-08-17 11:20:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[This metaphor is perfect for a blog. Finally categories feel like folders rather than search-engine sludge.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>2</wp:comment_id>
+			<wp:comment_author><![CDATA[Maya]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[maya@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-08-17 12:05:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-08-17 12:05:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Agreed, and the preview pane is the part that sold me. Is the row selection doing anything clever, or is it just data attributes?]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>1</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>3</wp:comment_id>
+			<wp:comment_author><![CDATA[Samir]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[samir@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-08-17 14:40:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-08-17 14:40:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[How are you handling the comment markup? A custom walker, or are you filtering the default output?]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>4</wp:comment_id>
+			<wp:comment_author><![CDATA[Joel]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[joel@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-08-16 18:00:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-08-16 18:00:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Saving this one. Grouping the archive by year and month is so much better than the usual flat list.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+	<item>
+		<title><![CDATA[Tailwind is my design system]]></title>
+		<link>https://demo.example.com/?p=102</link>
+		<pubDate>2026-08-16 14:20:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>For years I wrote CSS the way I was taught: semantic class names, a separate stylesheet, careful cascade management. It worked until it didn&#8217;t &#8212; usually around the point where three components needed almost-but-not-quite the same spacing.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The constraint is the point</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A utility scale gives you eight spacing values instead of infinity. That sounds limiting until you notice that every layout you have ever admired used about eight spacing values.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The scale removes a decision you were never making well anyway. What remains is composition, which is the part that actually needs judgement.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where it stops working</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Utilities are a poor fit for anything that has to be computed at runtime. A progress bar whose width comes from a scroll position cannot be a class, because the compiler only ever sees classes that exist literally in your source.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>That is not a flaw. It is a boundary, and boundaries are useful: they tell you exactly where an inline style is the correct answer rather than a lazy one.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What a design system actually has to do</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A design system has three jobs: make the common case fast, make the inconsistent case obvious, and make the exceptional case possible. Most systems nail the first, ignore the second, and actively obstruct the third.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Component libraries obstruct the third because the escape hatch is always a prop that nobody wants to add. Utility scales handle it naturally: the exceptional case is just a value the scale does not contain, written inline, visible in the diff, and impossible to mistake for the norm.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Inconsistency should be legible</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>This is the underrated part. When spacing lives in a stylesheet, drift is invisible &#8212; you find it months later with a screenshot comparison. When spacing lives in the markup, the moment someone writes an arbitrary value it shows up in review, next to the person who wrote it, at the time they wrote it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The objections, honestly</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The markup is noisy. That is true and it is the actual cost. I have made peace with it because I read markup in an editor with syntax highlighting and I read stylesheets while holding two files in my head, and the first turns out to be easier despite looking worse.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>It couples structure to presentation. Also true, and it matters if you genuinely reskin the same markup for different products. Almost nobody does. The theming most teams need is a token swap, which a utility scale handles fine.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>It does not scale to large teams. I have not found this. What does not scale is a large team with no agreement about the scale, which is a governance problem that a stylesheet would not have solved either.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What I would tell myself three years ago</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Configure the scale once, properly, before writing any components</li><li>Extract a component the third time you repeat a pattern, not the second</li><li>Never build a class name by concatenation &#8212; the compiler cannot see it</li><li>Put runtime-computed values in inline styles and stop feeling guilty about it</li><li>Read the generated stylesheet occasionally; it tells you what you actually use</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The last one is the most useful habit. Compiled output is an honest summary of a codebase&#8217;s design decisions, and it takes about five minutes to read.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[How constraints became creative freedom. I stopped fighting CSS and started composing with it.]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-16 14:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-16 14:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-16 14:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-16 14:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tailwind-is-my-design-system]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="tutorial"><![CDATA[Tutorial]]></category>
+		<wp:comment>
+			<wp:comment_id>5</wp:comment_id>
+			<wp:comment_author><![CDATA[Priya]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[priya@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-08-16 16:10:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-08-16 16:10:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[The bit about runtime values being a boundary rather than a flaw is the clearest explanation of this I have read.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+	<item>
+		<title><![CDATA[The invisible detail]]></title>
+		<link>https://demo.example.com/?p=103</link>
+		<pubDate>2026-08-11 10:05:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Zoom into any interface you find convincing and you will find a hairline. Not a border in the CSS sense &#8212; a one-pixel edge at ten percent opacity that separates two surfaces which are almost the same colour.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>It does almost nothing individually. Collectively it is the difference between panels that sit beside each other and panels that sit <em>on</em> each other.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Why opacity beats colour</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A hairline specified as a colour breaks the moment the background changes. The same hairline specified as black at eight percent adapts, because it is describing a relationship rather than a value.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>This is why translucent design systems age better than opaque ones. They encode intent instead of output.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where the pixels go</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Two surfaces at eight percent difference in luminance are indistinguishable. Add a one-pixel edge at eight percent black and they separate immediately. The edge is carrying almost all the information, at almost none of the visual cost.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Shadows lie about distance</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A large soft shadow says &#8220;this is far above the surface.&#8221; Most interfaces use one on elements that are conceptually adjacent, which is why so many cards feel like they are floating for no reason. A hairline plus a tight shadow says &#8220;this is one layer up,&#8221; which is usually what you meant.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The corollary: if everything has a shadow, nothing has depth. Elevation is a relative claim and it needs a baseline of things at rest.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[One-pixel borders, half-opacity fills, and the small tricks that make an interface feel physical.]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-11 10:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-11 10:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-11 10:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-11 10:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-invisible-detail]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="note"><![CDATA[Note]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Building a Spotlight for the web]]></title>
+		<link>https://demo.example.com/?p=104</link>
+		<pubDate>2026-08-04 16:30:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=104</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Every application eventually grows a command palette. The ones that feel good share three properties: the index is built ahead of time, matching is forgiving, and the keyboard never hands control back to the mouse.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Index ahead of time</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The temptation is to search on keystroke against the source of truth. Do not. Build a flat index once, keep it in memory, and search that. A thousand records is nothing; a network round trip per keystroke is everything.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Forgiving matching</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Exact substring matching feels broken the first time a user transposes two letters. Subsequence matching &#8212; every character of the query appearing in order, not necessarily adjacent &#8212; is about fifteen lines of code and covers most typos.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Rank by how early and how tightly the match lands. That single heuristic gets you most of the way to feeling intelligent.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Never lose the keyboard</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Arrow keys move the selection. Enter opens. Escape closes and returns focus to whatever opened the palette. If any of those three drop the user back to the mouse, the whole feature has failed at its one job.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Ranking is the whole product</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Matching decides what appears. Ranking decides whether people trust it. A palette that surfaces the right item third feels broken in a way that is hard to articulate and easy to abandon.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The heuristic that got me most of the way: score by where the match starts, how tightly the matched characters cluster, and whether the match falls on a word boundary. Three signals, weighted roughly ten to three to one, recomputed on every keystroke over an in-memory array. It runs in under a millisecond for a few thousand records and it is about forty lines.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Recency beats cleverness</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Then multiply by a recency factor. Whatever the user picked last time, for this query prefix, goes first. This one change did more for perceived quality than every scoring refinement combined, because a command palette is used by the same person doing the same handful of things all day.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The details that make it feel native</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Open on the shortcut, and also on the shortcut while it is already open &#8212; that should close it</li><li>Preserve the query when reopening within a few seconds, discard it after</li><li>Never let the selection fall outside the visible scroll area</li><li>Show what the shortcut was, so people learn it without reading documentation</li><li>Make Escape always work, from any nested state, no exceptions</li></ul><!-- /wp:list -->
+
+<!-- wp:heading --><h2>Accessibility is not an afterthought here</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A command palette is a keyboard feature, so it is the one place where getting assistive technology right is not optional. The input needs a role of combobox, the list needs a listbox role, and the active option needs to be referenced with the active-descendant attribute rather than actually receiving focus &#8212; because focus must stay in the text field for typing to keep working.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Announce the result count when it changes, politely, so a screen reader user learns that their query narrowed things without having to arrow through the list to find out.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Command-K everything: indexing, fuzzy matching, and the keyboard patterns that make search feel instant.]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-04 16:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-04 16:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-04 16:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-04 16:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[building-a-spotlight]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="tutorial"><![CDATA[Tutorial]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Writing more, publishing less]]></title>
+		<link>https://demo.example.com/?p=105</link>
+		<pubDate>2026-07-29 08:15:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=105</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I wrote every day for a hundred days. I published eleven times. That ratio bothered me for about a month and then became the most useful thing I learned.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The draft is the thinking</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Most of what I wrote was not bad. It was unfinished thinking that looked like finished writing, which is a much more dangerous thing to publish.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>Writing that you do not publish is not wasted. It is the part where you find out whether you actually believe the thing.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>What survived</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Every piece that made it out had the same shape: I started with a position I held loosely, argued against it properly, and either changed my mind or found the real reason I held it. The ones that stayed in the drawer never got past the first draft&#8217;s confidence.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A hundred-day writing experiment, and what survived the filter afterwards.]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-29 08:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-29 08:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-29 08:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-29 08:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[writing-more-publishing-less]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Glassmorphism done right]]></title>
+		<link>https://demo.example.com/?p=106</link>
+		<pubDate>2026-07-22 11:45:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=106</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Blur is the implementation. Material is the idea. Confusing the two is why so much translucent design looks like a filter rather than a surface.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Saturation is doing the work</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A backdrop blur on its own looks like frosted plastic. Add saturation and it looks like glass, because real glass concentrates the colour behind it rather than washing it out.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The pairing matters more than the amount. Twenty-four pixels of blur at a hundred and eighty percent saturation reads as a material. Sixty pixels at a hundred percent reads as a mistake.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Depth needs an edge</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Translucency alone does not create layering, because the eye cannot tell where one surface ends. A single hairline at the boundary does more for perceived depth than any amount of shadow.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What it costs</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Backdrop blur is one of the more expensive things you can ask a compositor to do, and it is expensive per frame while anything behind it moves. On a static window it is free; on a scrolling list it can be the difference between smooth and not.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The mitigation is boring: blur small regions, not large ones, and never blur something that sits above a scrolling container if you can put it beside one instead.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Accessibility</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Text on a translucent surface has a contrast ratio that depends on what is behind it, which means it does not have one. Either put the text on an opaque plate within the translucent surface, or ensure the worst case still passes. Measuring against the average background is measuring the case that does not matter.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[It is not blur, it is material. Depth, hierarchy, and how light should behave.]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-22 11:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-22 11:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-22 11:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-22 11:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[glassmorphism-done-right]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Figma auto-layout is actually flexbox]]></title>
+		<link>https://demo.example.com/?p=107</link>
+		<pubDate>2026-07-15 13:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=107</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>For a year I treated auto-layout as a Figma feature. Then I noticed the properties panel was flexbox with different words, and my handoffs stopped being arguments.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The translation table</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Direction is <code>flex-direction</code></li><li>Spacing between items is <code>gap</code></li><li>Padding is <code>padding</code></li><li>Hug contents is <code>fit-content</code></li><li>Fill container is <code>flex: 1</code></li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Once the vocabulary lines up, a design file stops being a picture of an interface and starts being a specification for one.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What it fixes</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Designers stop producing layouts that cannot exist. Engineers stop guessing at intent. Nobody has the conversation about whether that gap is sixteen or twenty pixels, because the file already answered it.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[The mental model shift that fixed my handoff process permanently.]]></excerpt:encoded>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-15 13:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-15 13:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-15 13:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-15 13:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[figma-auto-layout-is-flexbox]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="tutorial"><![CDATA[Tutorial]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[My launcher extensions setup]]></title>
+		<link>https://demo.example.com/?p=108</link>
+		<pubDate>2026-07-08 09:20:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=108</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The value of a launcher is not the launcher. It is that a hundred small frictions each cost two seconds instead of twenty, and two seconds does not break concentration.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The ones that earn their place</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Switch to a project directory and open the editor in one step</li><li>Paste the current branch name</li><li>Convert a selected timestamp to a readable date</li><li>Open the staging site for whatever repository I am in</li><li>Toggle focus mode and the do-not-disturb setting together</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>None of these are impressive. All of them run dozens of times a day, which is the only metric that matters for a tool like this.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The ones I deleted</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Anything I used less than weekly. A launcher with sixty commands is a search problem wearing a productivity costume.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>How I decide what earns a shortcut</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Count how many times you did it last week. If the honest answer is under five, a shortcut is a thing to remember rather than a thing that helps. Memory is the scarce resource, not keys.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Scripts beat integrations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Every official integration I installed eventually broke on an API change or asked me to reauthenticate at the worst moment. Ten-line shell scripts that shell out to tools I already have installed have never broken once, because the interface they depend on is thirty years old.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Ten small scripts I run a hundred times a day to stay in flow.]]></excerpt:encoded>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-08 09:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-08 09:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-08 09:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-08 09:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[my-raycast-setup]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+		<category domain="post_tag" nicename="tools"><![CDATA[Tools]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Why I deleted my second brain]]></title>
+		<link>https://demo.example.com/?p=109</link>
+		<pubDate>2026-07-01 15:10:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=109</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I spent two years building a linked note system. It was beautiful. I never once used it to find something I did not already remember.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The graph flatters you</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A dense graph looks like knowledge. What it actually measures is how much time you spent making connections, which is not the same as how much you understood.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>A note you cannot find is not a note. It is a diary entry about having had a thought.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>Folders have edges</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A folder forces a decision: does this belong here or somewhere else? That decision is the filing. Links defer the decision forever, which feels generous and turns out to be the problem.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What I actually lost</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Almost nothing, which was the uncomfortable part. I exported everything, moved it into dated folders, and in the following year I went looking for a specific old note about eleven times. Every one of those times I found it with full-text search in under ten seconds.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Search was doing the job I believed the link graph was doing. The graph was doing a different job: making me feel like the reading had been productive.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The productivity of feeling productive</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Building the system is enormously satisfying. It has all the texture of real work &#8212; decisions, structure, visible progress &#8212; without the risk of being wrong in public. That is exactly what makes it dangerous.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>Any activity that feels like thinking and cannot fail is probably not thinking.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:paragraph --><p>The test I use now: has this note changed anything I did? Not &#8220;could it&#8221;. Did it. Notes that pass are rare, and they are almost always short and written in my own words rather than quoted.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What I kept</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>A single file per project, appended to, never reorganised</li><li>A reading log with one sentence per book about what I disagreed with</li><li>Dated folders, because a date is a fact and a category is an opinion</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The reading log is the only part that surprised me. Recording disagreement rather than summary forces a position, and a position is the thing that turns out to be worth having later.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Notes should have edges, not links. An argument for folders over graphs.]]></excerpt:encoded>
+		<wp:post_id>109</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-01 15:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-01 15:10:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-01 15:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-01 15:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[why-i-deleted-my-second-brain]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[App router caching pitfalls]]></title>
+		<link>https://demo.example.com/?p=110</link>
+		<pubDate>2026-06-24 17:40:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=110</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The framework caches at four levels and each one is invisible until it bites. Here is the order I now check them in when something is stale.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The four layers</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>The request memo, which lives for one render pass</li><li>The data cache, which survives deployments unless you say otherwise</li><li>The route cache, which is why your dynamic page rendered once</li><li>The client router cache, which is why it is still wrong after a hard refresh</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Nearly every bug I have chased was the third one. A route that reads no dynamic input gets rendered at build time, and it does not tell you.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The diagnostic</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Add a timestamp to the page. If it never changes, you are static. If it changes on reload but not on navigation, you are hitting the client cache. Two minutes of instrumentation beats an hour of documentation.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>A debugging order that works</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Instrument before you read documentation. Put the current time in the page, deploy, and observe. Whether the timestamp changes, and under which kind of navigation, identifies the layer in about two minutes.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The one that catches everyone</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A page with no dynamic input renders once at build time and serves that forever. It is correct behaviour and it is invisible, because nothing warns you that your page was eligible. If your data is fresh in development and stale in production, this is almost always why.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Caching layers, server components, and the failure modes nobody warns you about.]]></excerpt:encoded>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-24 17:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-24 17:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-24 17:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-24 17:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[nextjs-app-router-pitfalls]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="note"><![CDATA[Note]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[The twelve-column myth]]></title>
+		<link>https://demo.example.com/?p=111</link>
+		<pubDate>2026-06-17 12:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=111</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Twelve columns divide neatly into halves, thirds, quarters and sixths. That is genuinely useful &#8212; for dashboards. For prose it is a solution to a problem you do not have.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Reading wants one column</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Text has an optimal measure of roughly sixty-five characters. Every column system I have used eventually gets overridden on the article template, because the grid and the measure want different things.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>So start from the measure. Set the reading column first, then arrange everything else around it. The grid becomes a layout tool rather than a constraint you fight.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What to do instead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Set the reading measure first. Sixty to seventy characters, expressed as a max-width on the content column. Then place everything else relative to that column rather than to a page-wide grid.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Sidebars become fixed widths beside a flexible centre. Full-bleed elements become explicit exceptions. The layout gets simpler to reason about because there is one governing constraint instead of twelve interchangeable ones.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>When twelve columns is right</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Dashboards, tables, anything where the primary content is a grid of comparable things. There the divisibility genuinely helps, because you are laying out peers rather than a hierarchy with a spine.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Which is the actual lesson: the grid should come from the content&#8217;s structure. Importing a system designed for a different structure is how you end up overriding it on every important page.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Grids that work for reading, rather than grids that work for dashboards.]]></excerpt:encoded>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-17 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-17 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-17 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-17 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-twelve-column-myth]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Launch notes: version two]]></title>
+		<link>https://demo.example.com/?p=112</link>
+		<pubDate>2026-06-10 10:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=112</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Version two is out. It is mostly smaller than version one, which was the hardest decision in it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What changed</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Search is instant and no longer round-trips</li><li>The sidebar remembers where you were</li><li>Keyboard navigation covers every list in the application</li><li>Roughly forty percent less JavaScript on first load</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The removals took longer to agree on than the additions took to build.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What we removed</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Three view modes that between them had under two percent usage</li><li>A settings screen with eleven toggles, now four</li><li>The onboarding tour</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The tour was the argument. It existed because the interface needed explaining, and the correct response to that is not a better tour.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[What two years of iteration taught us about shipping something people keep.]]></excerpt:encoded>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-10 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-10 10:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-10 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-10 10:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[launch-notes-v2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="changelog"><![CDATA[Changelog]]></category>
+		<category domain="post_tag" nicename="update"><![CDATA[Update]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Typography that breathes]]></title>
+		<link>https://demo.example.com/?p=113</link>
+		<pubDate>2025-09-28 14:25:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=113</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I spent years treating vertical rhythm as a tidiness problem. It is a tone problem. Tight leading reads as urgent. Open leading reads as considered. Neither is correct in the abstract.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The change that mattered</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Moving body text from fourteen to seventeen pixels and leading from 1.4 to 1.7 did more for how the writing felt than any typeface change I have made.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>Nobody has ever told me a page was too easy to read.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>The numbers I use now</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Body copy at seventeen pixels, leading 1.7</li><li>Measure capped around sixty-five characters</li><li>Headings at 1.15 leading, because tight looks deliberate at large sizes</li><li>Paragraph spacing at roughly one line, never less</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>None of these are laws. They are a starting point that is defensible, which matters more than being optimal, because it ends the argument and lets you look at real text.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Read it on a phone at night</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Most typography decisions are made on a large bright display by someone who already knows what the text says. Almost all reading happens somewhere else. Checking your work in the actual conditions changes more decisions than any amount of theory.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Spacing is voice. What changed when I stopped optimising for density.]]></excerpt:encoded>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-28 14:25:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-28 14:25:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-28 14:25:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-28 14:25:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[typography-that-breathes]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Stop reaching for effects]]></title>
+		<link>https://demo.example.com/?p=114</link>
+		<pubDate>2025-09-22 11:30:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=114</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Most effects I review are synchronising two pieces of state that should have been one piece of state and a calculation.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The question to ask</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Can this value be computed from what I already have during render? If yes, compute it. An effect that sets state from other state is a render that happens twice and a bug that happens eventually.</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Filtering a list is a calculation, not an effect</li><li>Deriving a total is a calculation</li><li>Resetting a form when the identifier changes is a key, not an effect</li><li>Fetching data is genuinely an effect</li></ul><!-- /wp:list -->
+
+<!-- wp:heading --><h2>What is left</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Synchronising with something outside the framework: the network, the document title, a subscription, a timer. That is the actual job description.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The three questions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Before writing an effect I ask three things in order, and most effects do not survive the first.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Can I compute this during render?</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>If the value is a function of other values I already have, compute it. Filtering, sorting, totalling, formatting, deriving a boolean from two other booleans &#8212; none of these need an effect, and every one of them I have seen implemented as one.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Can I compute this during the event?</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>If something should happen because the user did something, do it in the handler. An effect that watches a piece of state so it can react to a click is a click handler with extra steps and a rendering pass in between.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Can I reset this with a key?</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>If a component needs to forget everything when an identifier changes, give it a key. React will unmount and remount it, all state resets, and you have deleted an effect and a class of bugs at the same time.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What survives</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Synchronising with something outside React: a subscription, a timer, the document title, a fetch, an observer. These are genuinely effects, and they all share a shape &#8212; set something up, tear it down, and the teardown is the part people skip.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The cost of getting it wrong</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>An effect that sets state from state produces two renders where one would do. On its own that is nothing. Multiplied through a list of a hundred rows, each with its own derived value, it becomes the reason your interface feels heavy without any single thing being slow.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>More importantly it makes the data flow non-obvious. Someone reading the component can no longer tell what the value is by reading upward; they have to simulate an extra pass. That is the real cost, and it does not show up in a profiler.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Derive state instead of synchronising it. A mental model that removes most of your effects.]]></excerpt:encoded>
+		<wp:post_id>114</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-22 11:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-22 11:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-22 11:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-22 11:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[stop-using-useeffect]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="tutorial"><![CDATA[Tutorial]]></category>
+		<wp:comment>
+			<wp:comment_id>6</wp:comment_id>
+			<wp:comment_author><![CDATA[Dana]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[dana@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-09-23 09:15:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-09-23 09:15:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[The key-instead-of-effect trick for resetting forms took me three years to learn. Worth the price of admission.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>7</wp:comment_id>
+			<wp:comment_author><![CDATA[fris]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[fris@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[127.0.0.1]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-09-23 10:02:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-09-23 10:02:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[It is genuinely under-documented. I only found it by reading the source.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>6</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+	<item>
+		<title><![CDATA[My issue-tracker workflow]]></title>
+		<link>https://demo.example.com/?p=115</link>
+		<pubDate>2025-09-18 09:50:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=115</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The tracker is not the process. The process is deciding what not to do, and the tracker is where that decision becomes visible to other people.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Three rules</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Anything without an owner is not a task, it is a wish</li><li>A cycle that is full is a cycle that is finished being planned</li><li>If something rolls over twice it gets closed, not moved</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The third rule was the one that changed everything. A backlog you never close is a list of things you have decided to feel bad about.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Cycles are a forcing function</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A cycle is not a deadline. It is a container with a fixed size, and its value is entirely in what it makes you refuse. A backlog is infinite and therefore free; a two-week container costs something to put things into, which is the only mechanism I have found that produces honest prioritisation.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Estimating badly on purpose</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>We estimate in three sizes: a day, a few days, and too big. Anything in the third bucket gets broken up before it can be scheduled. That is the entire estimation process and it has been more accurate than the two point-based systems it replaced.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The accuracy comes from the third bucket, not the first two. Most schedule failures are not small mistakes accumulating; they are one item that was secretly four items.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What I stopped doing</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Burndown charts &#8212; they measured whether we guessed well, not whether we shipped</li><li>Carrying items forward silently</li><li>Statuses between &#8220;in progress&#8221; and &#8220;done&#8221;</li><li>Estimating anything in the backlog before it was scheduled</li></ul><!-- /wp:list -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Issues, cycles, and how I ship calmly every week without a burndown chart.]]></excerpt:encoded>
+		<wp:post_id>115</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-18 09:50:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-18 09:50:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-18 09:50:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-18 09:50:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[my-linear-workflow]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+		<category domain="post_tag" nicename="tools"><![CDATA[Tools]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Content operations for tiny teams]]></title>
+		<link>https://demo.example.com/?p=116</link>
+		<pubDate>2025-09-12 16:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=116</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Two writers and an engineer do not need a content management workflow. They need a folder, a review step, and something that shouts when a link breaks.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The pipeline</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Drafts live as files beside the code they describe</li><li>Review happens in pull requests, which writers learn in an afternoon</li><li>Continuous integration checks links, spelling, and front-matter</li><li>Merging publishes</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The whole thing is about eighty lines of configuration and it has outlived three tools we were told to use instead.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Why files win at this size</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A content management system solves permissions, workflow, and non-technical editing. With two writers who both use an editor, none of those are problems, and you have taken on a database, an upgrade path, and a plugin surface in exchange for solving nothing.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The checks that pay for themselves</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Internal links resolve to files that exist</li><li>External links return something other than a 404, checked weekly rather than per commit</li><li>Front-matter has every required field</li><li>No document is missing a description</li><li>Spelling, with a project dictionary that everyone can add to</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The link checker has caught more genuine problems than everything else combined, mostly because pages get renamed and nobody thinks about who was pointing at them.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>When to stop doing this</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The moment someone who does not use an editor needs to publish without help. Not when they need to suggest an edit &#8212; a document with a comment thread handles that fine &#8212; but when they need to ship. At that point the tooling has become a gate, and gates are how content operations die.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Moving from a wiki to files in a repository, with continuous integration doing the boring parts.]]></excerpt:encoded>
+		<wp:post_id>116</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-12 16:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-12 16:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-12 16:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-12 16:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contentops-for-tiny-teams]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+		<category domain="post_tag" nicename="tutorial"><![CDATA[Tutorial]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Pricing page teardown]]></title>
+		<link>https://demo.example.com/?p=117</link>
+		<pubDate>2025-09-05 13:15:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=117</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A pricing page is the most honest artefact a company produces. It shows you exactly who they think their customer is.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The tell is the middle column</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Whatever is highlighted is what the business needs you to pick, which is not always what you need to pick. Three tiers with the middle emphasised is not a layout convention, it is an anchoring device.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The pages I trust most are the ones where the cheapest tier is genuinely usable. It signals that the product works and they expect you to grow into it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The questions a pricing page has to answer</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Which tier am I? &#8212; answered in under five seconds or not at all</li><li>What happens when I outgrow this?</li><li>What is the thing that will surprise me on the bill?</li><li>Can I leave?</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Most pages answer the first well and the other three badly or not at all. The third is the one that determines whether people trust you a year in, and it is almost always buried in documentation.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Per-seat pricing is a product decision</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Charging per seat means every internal advocate has to justify each new person. It quietly caps adoption inside an organisation and it turns your champion into a budget administrator. Sometimes that is the right trade. It is rarely made as a trade.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The annual toggle</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Defaulting to annual pricing with monthly shown in small text is technically honest and reads as a trick, because the number the eye lands on is not the number most people will pay. The pages I trust show both at the same weight and let the discount do the persuading.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Three pricing pages dissected for what they are actually optimising.]]></excerpt:encoded>
+		<wp:post_id>117</wp:post_id>
+		<wp:post_date><![CDATA[2025-09-05 13:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-09-05 13:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-09-05 13:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-09-05 13:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pricing-page-teardown]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Edge functions and the latency you forgot]]></title>
+		<link>https://demo.example.com/?p=118</link>
+		<pubDate>2025-08-29 10:30:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=118</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Edge compute moves your code to the user. It does not move your database. If the function makes three sequential queries to a single region, you have made things worse, not better.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The arithmetic</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Three round trips at ninety milliseconds is two hundred and seventy milliseconds of waiting, and you have paid it in a place with less memory and a shorter timeout.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Edge wins for work that needs no origin data: redirects, header rewriting, personalisation from a cookie, geolocation. Everything else wants to be near the data.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>A rule of thumb</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Move code to the edge when it needs no origin data, or exactly one round trip. Beyond that the latency you saved on the first hop is spent several times over on the ones after it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The pattern that does work</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Read-through caching at the edge with a short window. The first request pays for the origin trip; everything after it for the next few seconds is local. For anything read-heavy this is most of the benefit of edge compute with none of the sequential-query trap.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Running close to the user does not help if your data lives somewhere else.]]></excerpt:encoded>
+		<wp:post_id>118</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-29 10:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-29 10:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-08-29 10:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-08-29 10:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[edge-function-latency]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="note"><![CDATA[Note]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[The inbox rule that finally stuck]]></title>
+		<link>https://demo.example.com/?p=119</link>
+		<pubDate>2025-08-21 08:40:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=119</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Every inbox methodology I tried failed the same way: it required daily maintenance, and the day I skipped it was the day it collapsed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The rule</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Anything addressed to a list, an alias, or more than four people skips the inbox entirely. Not archived &#8212; filed, unread, into one folder I read once a day.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>It removed about seventy percent of arriving mail and needed no discipline at all, which is the only reason it survived.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[One filter that changed email for good, after a decade of systems that did not.]]></excerpt:encoded>
+		<wp:post_id>119</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-21 08:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-21 08:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-08-21 08:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-08-21 08:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-inbox-zero-that-stuck]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+		<category domain="post_tag" nicename="note"><![CDATA[Note]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[A micro-interaction checklist]]></title>
+		<link>https://demo.example.com/?p=120</link>
+		<pubDate>2025-08-15 15:20:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=120</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Motion should explain a change, not announce it. Here is the checklist I run before shipping any transition.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Durations</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Under 100ms reads as instant &#8212; use it for hover and focus</li><li>150 to 250ms reads as responsive &#8212; use it for most state changes</li><li>Over 400ms reads as a decision the interface made without you</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>If you cannot decide, choose the shorter one. Nobody has ever complained that an interface responded too quickly.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The one that gets skipped</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Every animation needs a reduced-motion path. Not a slower version &#8212; an instant one. The state change still has to happen; only its choreography goes away.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Easing, briefly</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Things entering the screen decelerate. Things leaving accelerate. Things moving between two on-screen positions do both. That is nearly the whole of it, and it maps to how objects behave in a world with friction, which is why it reads as natural rather than as animation.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The test</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Set the animation to five times its duration and watch it once. Every flaw becomes obvious &#8212; the overshoot, the property that starts late, the element that moves along a path nothing else uses. Then set it back and trust what you saw.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Duration, easing, and the small rules that keep motion from becoming noise.]]></excerpt:encoded>
+		<wp:post_id>120</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-15 15:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-15 15:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-08-15 15:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-08-15 15:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[micro-interactions-checklist]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="tools"><![CDATA[Tools]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Writing with language models, without the slop]]></title>
+		<link>https://demo.example.com/?p=121</link>
+		<pubDate>2025-08-10 11:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=121</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The failure mode is not that the output is wrong. It is that it is plausible, uniform, and completely without a position.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where it helps</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Arguing against a draft you are too close to</li><li>Finding the three sentences doing no work</li><li>Turning a rambling voice note into an outline</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>All three have something in common: the thinking stays yours and the labour is delegated.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where it does not</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Generating the position. A piece with no author has no reason to exist, and readers detect the absence long before they can name it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>A process that works for me</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>I write the argument badly, in full, in my own voice. Then I ask for the strongest objection to it. Then I rewrite. The model never touches the prose that ships, and it improves the prose that ships considerably.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3>Objections rather than improvements</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>&#8220;Make this better&#8221; produces something smoother and less specific. &#8220;What is the strongest argument against this?&#8221; produces something I have to answer, and answering it is where the piece gets its spine.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The uniformity problem</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Generated prose has a characteristic shape: balanced clauses, hedged claims, an even distribution of emphasis. It reads as competent and forgettable, because it is averaging over an enormous amount of competent forgettable writing.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Good writing is lopsided. It spends four paragraphs on the thing that matters and one sentence on the thing that does not. Averaging destroys exactly that asymmetry, which is why the output feels wrong even when every sentence is defensible.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>The tell is not that a sentence is bad. It is that no sentence is more important than the others.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>Where I have changed my mind</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>I was dismissive about using it for research and I was wrong. Not for facts &#8212; for orientation. Asking what the main positions in a debate are, then going and reading the actual sources, is genuinely faster than finding the shape of a field by wandering through it.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The rule I settled on: it can tell me where to look. It cannot tell me what is true, and it certainly cannot tell me what I think.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Prompts as constraints rather than crutches, and where the technology genuinely helps.]]></excerpt:encoded>
+		<wp:post_id>121</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-10 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-10 11:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-08-10 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-08-10 11:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[writing-with-llms]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Comparing platform costs honestly]]></title>
+		<link>https://demo.example.com/?p=122</link>
+		<pubDate>2025-08-02 17:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=122</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Both platforms are close to free until they are suddenly not, and the cliff is in a different place for each.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where the money goes</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Bandwidth is rarely the problem for content sites</li><li>Function invocations are the problem for anything interactive</li><li>Image optimisation is the surprise on nearly every bill</li><li>Build minutes matter only if your build is slow, which is fixable</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Model your actual traffic shape before choosing. The published per-unit prices are almost never the deciding factor.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[What hosting actually costs once you scale past a hobby project.]]></excerpt:encoded>
+		<wp:post_id>122</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-02 17:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-02 17:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-08-02 17:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-08-02 17:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[vercel-versus-cloudflare]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Changelog: search, shortcuts, and speed]]></title>
+		<link>https://demo.example.com/?p=123</link>
+		<pubDate>2025-07-28 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=123</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A smaller release than usual, and almost entirely about things that were already there.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Changed</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Search results now rank by match position rather than date</li><li>Every list supports arrow-key navigation</li><li>The preview pane renders before scripts load</li><li>Roughly twelve kilobytes less JavaScript</li></ul><!-- /wp:list -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Faster search, full keyboard coverage, and a smaller bundle.]]></excerpt:encoded>
+		<wp:post_id>123</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-28 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-28 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-28 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-28 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[changelog-july]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="changelog"><![CDATA[Changelog]]></category>
+		<category domain="post_tag" nicename="update"><![CDATA[Update]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Design that pays rent]]></title>
+		<link>https://demo.example.com/?p=124</link>
+		<pubDate>2025-07-20 14:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=124</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>&#8220;It feels better&#8221; is true and useless. If you cannot connect craft to something the business recognises, you will lose the argument to whoever brought a chart.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Things you can actually measure</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Time to first meaningful action</li><li>Support tickets mentioning a specific screen</li><li>Abandonment at a particular step</li><li>How often people use the undo you built</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>None of these measure beauty. All of them move when the work is good, which is close enough to win the argument.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Making the case without a chart</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>When there is no measurement available yet, the argument that works is a specific story about a specific person. Not &#8220;users find this confusing&#8221; but &#8220;three people last week clicked the wrong button and one of them emailed support about it.&#8221; Specificity is what survives the room.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The trap of measuring everything</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Some craft genuinely does not move a number in any reasonable timeframe. Consistency of tone. Error messages that explain rather than apologise. These compound into whether people trust the product, and trust shows up in retention twelve months later, entangled with forty other things.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>For those, the honest position is: this is a bet about who we are, we are making it deliberately, and we are not going to pretend a dashboard justified it.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Metrics for taste, and how to argue for craft without hand-waving.]]></excerpt:encoded>
+		<wp:post_id>124</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-20 14:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-20 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-20 14:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-20 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[design-that-pays-rent]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[The slow website manifesto]]></title>
+		<link>https://demo.example.com/?p=125</link>
+		<pubDate>2025-07-12 10:45:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=125</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I care a great deal about performance. I also think the industry has confused two different things: how quickly a page becomes usable, and how quickly a person moves through it.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The distinction</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The first should be as fast as physics allows. The second is a design decision, and optimising it without asking is how you end up with interfaces that hurry people through choices they should have made slowly.</p><!-- /wp:paragraph -->
+
+<!-- wp:quote --><blockquote class="wp-block-quote"><p>A page that loads in eighty milliseconds and is read for four seconds has not saved anyone any time.</p></blockquote><!-- /wp:quote -->
+
+<!-- wp:heading --><h2>Two different clocks</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Time-to-interactive is an engineering metric and it should be ruthlessly minimised. Time-on-task is a design metric and minimising it by default is a category error.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Nobody ships a product to help people spend less time reading. They ship it hoping people will read. Yet the entire measurement apparatus is oriented around reducing the second number, because it is easier to measure than whether anything was understood.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Where friction earns its place</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Before anything irreversible &#8212; deletion, publication, payment</li><li>Where a choice has consequences the person cannot see yet</li><li>At the end of a long piece, where a pause invites a response</li><li>Anywhere the fast path would be a mistake most of the time</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Note that none of these are about loading. They are about pacing, which is a different lever entirely and one that mostly gets pulled by accident.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>The honest version of the argument</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>I am not arguing for slow software. I am arguing that speed is instrumental, and we have started treating it as terminal. A page that loads instantly and pushes someone through a decision they regret has optimised the wrong number to four decimal places.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The measure I would rather have: did the person get what they came for, and would they come back. Both are harder to instrument, which is precisely why the industry optimises the ones that are not.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Fast is not always good. An argument for intentional slowness as a feature.]]></excerpt:encoded>
+		<wp:post_id>125</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-12 10:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-12 10:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-12 10:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-12 10:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-slow-website-manifesto]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+		<category domain="post_tag" nicename="essay"><![CDATA[Essay]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[My shell config of six years]]></title>
+		<link>https://demo.example.com/?p=126</link>
+		<pubDate>2025-07-01 08:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=126</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>My shell configuration has grown by about four lines a year. Everything I removed was something I added in an enthusiastic afternoon and never used again.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>What survived</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>A prompt showing the branch and nothing else</li><li>History that is shared, deduplicated, and large</li><li>Three aliases, all of them two characters</li><li>Completion, because it pays for itself hourly</li></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>The rule I settled on: nothing goes in unless I have wanted it three separate times. Most things never reach three.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Twenty-three lines, and why the brevity is the entire point.]]></excerpt:encoded>
+		<wp:post_id>126</wp:post_id>
+		<wp:post_date><![CDATA[2025-07-01 08:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-07-01 08:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2025-07-01 08:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2025-07-01 08:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[my-shell-config]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+		<category domain="post_tag" nicename="tools"><![CDATA[Tools]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[About]]></title>
+		<link>https://demo.example.com/?p=127</link>
+		<pubDate>2026-06-01 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=127</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I am a product designer who writes code, which mostly means I am the person in the meeting asking whether we actually need the modal.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Now</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Building tools for writing, and documenting the process publicly whether or not it goes well.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Previously</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A decade across design systems, developer tools, and one memorable year on a product nobody used. That year taught me more than the rest combined.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>Elsewhere</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Most of what I think is in the archive here. The rest is in drafts, which is where it usually belongs.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A designer who codes, building calm software with an unusual amount of attention to the edges.]]></excerpt:encoded>
+		<wp:post_id>127</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[default]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://demo.example.com/?p=128</link>
+		<pubDate>2026-06-01 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=128</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Use the form and it reaches me directly. I read everything and reply to most things within a day or two.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Project enquiries, writing, corrections, or anything else &#8212; the form goes straight to my inbox.]]></excerpt:encoded>
+		<wp:post_id>128</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[template-pages/template-contact.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Now]]></title>
+		<link>https://demo.example.com/?p=129</link>
+		<pubDate>2026-06-01 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=129</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Updated whenever it stops being true.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2>This month</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Rebuilding the writing tooling around plain files</li><li>Reading about interface history rather than interface trends</li><li>Trying to publish weekly rather than in bursts</li></ul><!-- /wp:list -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[What has my attention this month.]]></excerpt:encoded>
+		<wp:post_id>129</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[now]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[default]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Uses]]></title>
+		<link>https://demo.example.com/?p=130</link>
+		<pubDate>2026-06-01 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=130</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Desk</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>A laptop and a single large display</li><li>A mechanical keyboard I have never once customised</li><li>A chair that cost more than the keyboard and was worth it</li></ul><!-- /wp:list -->
+
+<!-- wp:heading --><h2>Software</h2><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>An editor with almost no plugins</li><li>A launcher doing a dozen small jobs</li><li>A terminal, a browser, and a notes file</li></ul><!-- /wp:list -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[The hardware, software, and settings I actually use every day.]]></excerpt:encoded>
+		<wp:post_id>130</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[uses]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[default]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Links]]></title>
+		<link>https://demo.example.com/?p=131</link>
+		<pubDate>2026-06-01 09:00:00</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=131</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A short list, kept short on purpose.</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><li>Writing on interface history</li><li>Two newsletters that have never wasted my time</li><li>The design systems documentation I still reference</li></ul><!-- /wp:list -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Things worth your attention, updated occasionally.]]></excerpt:encoded>
+		<wp:post_id>131</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[links]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[default]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[All Articles]]></title>
+		<link>https://demo.example.com/?p=132</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=132</guid>
+		<description></description>
+		<content:encoded><![CDATA[◎]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>132</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[132]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="favorites"><![CDATA[Favorites]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[132]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Featured]]></title>
+		<link>https://demo.example.com/?p=133</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=133</guid>
+		<description></description>
+		<content:encoded><![CDATA[★]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>133</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[133]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="favorites"><![CDATA[Favorites]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[133]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/?featured=1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[About]]></title>
+		<link>https://demo.example.com/?p=134</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=134</guid>
+		<description></description>
+		<content:encoded><![CDATA[◍]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>134</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[134]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="favorites"><![CDATA[Favorites]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[127]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://demo.example.com/?p=135</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=135</guid>
+		<description></description>
+		<content:encoded><![CDATA[✉️]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>135</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[135]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="favorites"><![CDATA[Favorites]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[128]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Home]]></title>
+		<link>https://demo.example.com/?p=136</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=136</guid>
+		<description></description>
+		<content:encoded><![CDATA[fa-solid fa-folder]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>136</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[136]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[136]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Writing]]></title>
+		<link>https://demo.example.com/?p=137</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=137</guid>
+		<description></description>
+		<content:encoded><![CDATA[fa-regular fa-pen-to-square]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>137</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[137]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[137]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Archive]]></title>
+		<link>https://demo.example.com/?p=138</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=138</guid>
+		<description></description>
+		<content:encoded><![CDATA[fa-regular fa-clock]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>138</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[138]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[138]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/2026/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[]]></title>
+		<link>https://demo.example.com/?p=139</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=139</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>139</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[139]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[139]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:12:"dock-divider";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[#]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[About]]></title>
+		<link>https://demo.example.com/?p=140</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=140</guid>
+		<description></description>
+		<content:encoded><![CDATA[fa-regular fa-user]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>140</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[140]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[127]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Mail]]></title>
+		<link>https://demo.example.com/?p=141</link>
+		<pubDate>Mon, 01 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://demo.example.com/?p=141</guid>
+		<description></description>
+		<content:encoded><![CDATA[fa-regular fa-envelope]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>141</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-01 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[141]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="dock"><![CDATA[Dock]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[128]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+</channel>
+</rss>

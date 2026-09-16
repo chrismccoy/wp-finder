@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+
+@layer base {
+	* {
+		-webkit-font-smoothing: antialiased;
+		font-family: Inter, -apple-system, sans-serif;
+	}
+
+	mark {
+		background: theme('colors.highlight');
+		padding: 0 2px;
+		border-radius: 2px;
+	}
+
+	:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+		outline: 2px solid theme('colors.blue.600');
+		outline-offset: 2px;
+		border-radius: 4px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+}
+
+@layer components {
+	.serif {
+		font-family: theme('fontFamily.serif');
+	}
+
+	.glass {
+		backdrop-filter: blur(24px) saturate(180%);
+		-webkit-backdrop-filter: blur(24px) saturate(180%);
+	}
+
+	.no-scrollbar {
+		scrollbar-width: none;
+	}
+
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+
+	.mac-scroll {
+		scrollbar-width: thin;
+		scrollbar-color: rgba(0, 0, 0, 0.18) transparent;
+	}
+
+	.mac-scroll::-webkit-scrollbar {
+		width: 8px;
+		height: 8px;
+	}
+
+	.mac-scroll::-webkit-scrollbar-track {
+		background: transparent;
+	}
+
+	.mac-scroll::-webkit-scrollbar-thumb {
+		background: rgba(0, 0, 0, 0.18);
+		border-radius: 999px;
+		border: 2px solid transparent;
+		background-clip: content-box;
+	}
+
+	.mac-scroll::-webkit-scrollbar-thumb:hover {
+		background: rgba(0, 0, 0, 0.28);
+		background-clip: content-box;
+	}
+
+	.post-row.active {
+		background-color: rgb(59 130 246 / 0.12);
+	}
+
+	details[open] summary .chevron {
+		transform: rotate(90deg);
+	}
+
+	.wp-finder-skip-link {
+		position: absolute;
+		left: -9999px;
+		top: 0;
+		z-index: 100;
+		padding: 0.75rem 1.25rem;
+		background: theme('colors.zinc.900');
+		color: #fff;
+		font-size: 13px;
+		font-weight: 500;
+		border-radius: 0 0 theme('borderRadius.field') 0;
+	}
+
+	.wp-finder-skip-link:focus {
+		left: 0;
+	}
+
+	.wp-finder-drawer {
+		visibility: hidden;
+		transition:
+			transform 200ms ease-out,
+			visibility 200ms;
+	}
+
+	.wp-finder-drawer.is-open {
+		visibility: visible;
+	}
+
+	@media (min-width: 768px) {
+		.wp-finder-drawer {
+			visibility: visible;
+		}
+	}
+
+	.wp-finder-scrim {
+		opacity: 0;
+		visibility: hidden;
+		transition:
+			opacity 200ms ease-out,
+			visibility 200ms;
+	}
+
+	.wp-finder-scrim.is-open {
+		opacity: 1;
+		visibility: visible;
+	}
+
+	.wp-finder-moderation-note {
+		margin-top: 0.5rem;
+		font-size: 11px;
+		color: theme('colors.amber.700');
+	}
+}
+
+@tailwind utilities;
+
+@layer utilities {
+	.tap-target {
+		position: relative;
+	}
+
+	.tap-target::after {
+		content: '';
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		width: 44px;
+		height: 44px;
+		transform: translate(-50%, -50%);
+	}
+}
